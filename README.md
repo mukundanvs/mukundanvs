@@ -62,21 +62,9 @@ I'm a developer interested in artificial intelligence, backend engineering, auto
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mukundanvs&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukundanvs&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+<img src="./assets/github-stats.svg" alt="GitHub Statistics" width="500" />
 
 </div>
-
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mukundanvs&theme=github-dark&hide_border=true&area=true" alt="Contribution activity graph" />
-
-</div>
-
 
 ## Connect With Me
 
@@ -92,3 +80,4 @@ Open to collaboration, learning opportunities, and interesting software engineer
 *Always learning. Always building.*
 
 </div>
+
