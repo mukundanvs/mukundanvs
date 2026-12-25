@@ -77,3 +77,10 @@ I'm a developer interested in artificial intelligence, backend engineering, auto
 
 </div>
 
+
+## Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/mukundanvs)
+
+Open to collaboration, learning opportunities, and interesting software engineering projects.
+
