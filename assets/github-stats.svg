@@ -1,0 +1,21 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230">
+  <rect width="499" height="229" x=".5" y=".5" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <g font-family="Arial, sans-serif">
+    <text x="25" y="35" fill="#58a6ff" font-size="20" font-weight="bold">GitHub Statistics</text>
+    <g fill="#c9d1d9" font-size="15">
+      <text x="25" y="75">Public repositories</text>
+      <text x="25" y="105">Non-fork repositories</text>
+      <text x="25" y="135">Total repository stars</text>
+      <text x="25" y="165">Total repository forks</text>
+      <text x="25" y="195">Followers</text>
+    </g>
+    <g fill="#58a6ff" font-size="15" text-anchor="end">
+      <text x="470" y="75">11</text>
+      <text x="470" y="105">4</text>
+      <text x="470" y="135">10</text>
+      <text x="470" y="165">0</text>
+      <text x="470" y="195">1</text>
+    </g>
+  </g>
+</svg>
