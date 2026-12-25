@@ -84,3 +84,11 @@ I'm a developer interested in artificial intelligence, backend engineering, auto
 
 Open to collaboration, learning opportunities, and interesting software engineering projects.
 
+
+---
+
+<div align="center">
+
+*Always learning. Always building.*
+
+</div>
