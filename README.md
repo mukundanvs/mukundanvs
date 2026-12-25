@@ -68,3 +68,12 @@ I'm a developer interested in artificial intelligence, backend engineering, auto
 
 </div>
 
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mukundanvs&theme=github-dark&hide_border=true&area=true" alt="Contribution activity graph" />
+
+</div>
+
