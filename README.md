@@ -45,3 +45,15 @@ I'm a developer interested in artificial intelligence, backend engineering, auto
 ![Docker](https://img.shields.io/badge/Docker-181717?style=flat-square&logo=docker)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-181717?style=flat-square&logo=githubactions)
 
+
+## Featured Projects
+
+| Project | Description |
+| :--- | :--- |
+| [ResumeRound](https://github.com/mukundanvs/resume-round) | Privacy-first resume-powered interview preparation platform. |
+| [Claim Document Extractor](https://github.com/mukundanvs/claim-doc-extractor) | Full-stack insurance claim PDF extraction and structured data processing. |
+| [Flow Core](https://github.com/mukundanvs/flow_core_workflow_automation_system) | Workflow automation and orchestration system. |
+| [Desktop Automation MCP](https://github.com/mukundanvs/desktop_automation_mcp) | Intelligent desktop automation using the Model Context Protocol. |
+| [Multi-Agent Insurance Validation](https://github.com/mukundanvs/multiagent_insurance_claim_validation) | Multi-agent system for automated insurance claim validation. |
+| [Trackr](https://github.com/mukundanvs/Trackr_hospital_navigation_ecosystem-) | Hospital navigation and digital twin ecosystem. |
+
