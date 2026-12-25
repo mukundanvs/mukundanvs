@@ -57,3 +57,14 @@ I'm a developer interested in artificial intelligence, backend engineering, auto
 | [Multi-Agent Insurance Validation](https://github.com/mukundanvs/multiagent_insurance_claim_validation) | Multi-agent system for automated insurance claim validation. |
 | [Trackr](https://github.com/mukundanvs/Trackr_hospital_navigation_ecosystem-) | Hospital navigation and digital twin ecosystem. |
 
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mukundanvs&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukundanvs&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+
+</div>
+
